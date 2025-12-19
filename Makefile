@@ -45,4 +45,5 @@ flash: deps
 clean:
 	rm -rf "$(BUILD_DIR)"
 	rm -rf $(WS_DIR)
+	rm -rf $(VENV_DIR)
 
